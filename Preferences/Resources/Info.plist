@@ -7,7 +7,7 @@
 	<key>CFBundleExecutable</key>
 	<string>FakeClockUp</string>
 	<key>CFBundleIdentifier</key>
-	<string>jp.novi.FakeClockUp</string>
+	<string>com.ichitaso.fakeclockup</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundlePackageType</key>
@@ -21,8 +21,8 @@
 	<key>DTPlatformName</key>
 	<string>iphoneos</string>
 	<key>MinimumOSVersion</key>
-	<string>3.0</string>
+	<string>15.0</string>
 	<key>NSPrincipalClass</key>
-	<string>FakeClockUpListController</string>
+	<string>FakeClockUpSettingsController</string>
 </dict>
 </plist>

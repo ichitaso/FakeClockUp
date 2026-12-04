@@ -1,0 +1,16 @@
+Author: ichitaso <willfeeltips+fcu@gmail.com>
+Maintainer: ichitaso <willfeeltips+fcu@gmail.com>
+Name: FakeClockUp
+Package: com.ichitaso.fakeclockup
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: jp.novi.fakeclockup, jp.novi.fakeclockup2
+Replaces: jp.novi.fakeclockup, jp.novi.fakeclockup2
+Section: Tweaks
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Speed up system and app animations.
+Depiction: https://cydia.ichitaso.com/depiction/fakeclockup.html
+SileoDepiction: https://cydia.ichitaso.com/depiction/fakeclockup.json
+Homepage: https://ichitaso.com
+dev: novi, ichitaso
+Icon: https://raw.githubusercontent.com/ichitaso/FakeClockUp/refs/heads/master/Artwork/FakeClockUp%403x.png

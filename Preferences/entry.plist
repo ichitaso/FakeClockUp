@@ -2,8 +2,8 @@
     entry = {
 	bundle = FakeClockUp;
 	cell = PSLinkCell;
-	detail = FakeClockUpListController;
-	icon = FakeClockUp.png;
+	detail = FakeClockUpSettingsController;
+	icon = icon.png;
 	isController = 1;
 	label = FakeClockUp;
     };
