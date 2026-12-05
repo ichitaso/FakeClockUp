@@ -1,3 +1,7 @@
+English | [日本語](README_jp.md)
+
+![FakeClockUp](Artwork/Images/cover.jpg)
+
 # FakeClockUp
 
 Speeds up (or slows down) system and app animations on jailbroken iOS devices.
@@ -8,6 +12,18 @@ This is a maintained fork of [FakeClockUp](https://github.com/novi/FakeClockUp) 
 
 - iOS 15 - 26
 - rootless / roothide
+
+Tested: iPhone 7 Plus (15.1) / iPhone 14 Pro (16.5) / iPad Pro 11" (17.0) / iPad 7 (18.3.2) / iPhone 11 Pro (26.0.1)
+
+## Installation
+
+Add the repo https://cydia.ichitaso.com and install "FakeClockUp".
+
+## Screenshots
+
+| Settings | Animation Speed | Enabled Applications | Disabled Applications |
+|---|---|---|---|
+| <img src="Artwork/Images/FakeClockUp-01.png" width="200"> | <img src="Artwork/Images/FakeClockUp-02.png" width="200"> | <img src="Artwork/Images/FakeClockUp-03.png" width="200"> | <img src="Artwork/Images/FakeClockUp-04.png" width="200"> |
 
 ## Settings
 
@@ -22,7 +38,15 @@ This is a maintained fork of [FakeClockUp](https://github.com/novi/FakeClockUp) 
 
 Changes take effect right away without a respring.
 
+With the default settings (Whitelist Mode on, no apps selected), only SpringBoard is sped up: folders, app launch and close, the app switcher and so on. Add apps to the list if you want their in-app transitions faster too.
+
 Settings from the original FakeClockUp (`jp.novi.fakeclockup`) are not carried over.
+
+## History
+
+- January 2011: FakeClockUp by novi is released, published on novi's behalf by moyashi ([hitoriblog](http://hitoriblog.com/?p=1967), Japanese)
+- October 2012: r_plus's improved version is distributed on ichitaso's repo ([Will feel Tips](https://ichitaso.com/ipad/iphone-jbapp-fakeclockup/), Japanese)
+- 2026: Reworked for rootless / roothide and released as 1.0.0
 
 ## Credits
 
