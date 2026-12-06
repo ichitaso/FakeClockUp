@@ -57,6 +57,8 @@ Yusuke Ito さん (@novi_) の [FakeClockUp](https://github.com/novi/FakeClockUp
 
 ## ライセンス
 
-[Apache License, Version 2.0](LICENSE) で公開しています。
+[Apache License, Version 2.0](LICENSE) で公開しています。ただし、アプリ一覧 (`Preferences/FCAppListController.h` と `.m`) は除きます。
+
+アプリ一覧は All rights reserved です ([LICENSE-AppList](LICENSE-AppList))。書面での許可なく、他のプロジェクトでの再利用や、AI の学習・AI コーディングツールでの利用はできません。
 
 このプロジェクトはオリジナルの FakeClockUp を改変したものです。オリジナルからの変更は ichitaso によるものです。

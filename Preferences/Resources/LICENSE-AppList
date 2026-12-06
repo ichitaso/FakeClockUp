@@ -1,0 +1,35 @@
+FakeClockUp AppList License
+
+Copyright (c) 2026 ichitaso. All rights reserved.
+
+This notice covers the following files ("the AppList"):
+
+    Preferences/FCAppListController.h
+    Preferences/FCAppListController.m
+
+The rest of FakeClockUp stays under the Apache License, Version 2.0 (LICENSE).
+The Apache License does not apply to the AppList.
+
+1. You may read the AppList, and build and run FakeClockUp from this
+   repository for your own use.
+
+2. Any other use needs written permission from the copyright holder. In
+   particular, you may not copy, modify, distribute, publish, sublicense or
+   sell the AppList, in whole or in part, or use it in another project.
+
+3. Except by the copyright holder, no part of the AppList may be used to
+   train, fine-tune or evaluate a machine learning model, included in a
+   dataset, or given as input to an AI code-generation or code-review
+   service.
+
+4. Copies of the AppList published before this notice was added were
+   distributed under the Apache License, Version 2.0, and those copies
+   remain under it.
+
+5. This notice does not cover any material in the AppList that the
+   copyright holder did not write; such material stays under the terms of
+   its own authors.
+
+THE APPLIST IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE APPLIST.

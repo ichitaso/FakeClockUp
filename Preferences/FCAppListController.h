@@ -1,3 +1,6 @@
+// Copyright (c) 2026 ichitaso. All rights reserved.
+// Not covered by the Apache License; see LICENSE-AppList.
+
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import "Preferences.h"

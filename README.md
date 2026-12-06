@@ -57,6 +57,8 @@ Settings from the original FakeClockUp (`jp.novi.fakeclockup`) are not carried o
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE).
+Licensed under the [Apache License, Version 2.0](LICENSE), except for the app list (`Preferences/FCAppListController.h` and `.m`).
+
+The app list is all rights reserved ([LICENSE-AppList](LICENSE-AppList)). Without written permission, it may not be reused in other projects or used with AI training or AI coding tools.
 
 This project is a modified version of the original FakeClockUp. Changes from the original are made by ichitaso.
